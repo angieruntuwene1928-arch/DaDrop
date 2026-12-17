@@ -2,7 +2,7 @@
 
 Offline text and file transfer between a Windows laptop and a phone, over the
 local Wi-Fi or a phone hotspot. No internet, no accounts, no phone app: the
-phone uses its normal browser.
+phone uses its normal browser feel free to use or to try :D if there's anything i should change lmk
 
 ## How it works
 1. The laptop app runs a small web server (Qt `QTcpServer`) and shows a QR code.
