@@ -1,0 +1,9 @@
+build/
+build-release/
+dist/
+graphify-out/
+*.exe
+*.dll
+*.zip
+WHUproject-preview/
+.vscode/

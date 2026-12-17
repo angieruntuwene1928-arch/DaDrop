@@ -1,0 +1,10 @@
+<RCC>
+    <qresource prefix="/">
+        <file>assets/logo.png</file>
+        <file>assets/cat.png</file>
+        <file>assets/upload.png</file>
+        <file>assets/bolt.png</file>
+        <file>assets/nowifi.png</file>
+        <file>assets/shield.png</file>
+    </qresource>
+</RCC>
