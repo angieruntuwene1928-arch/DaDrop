@@ -1,6 +1,6 @@
 # 大Drop
 
-Da means big in chinese so its actually mean big drop ^^ but anyway this is a
+(大) Da means big in chinese so its actually mean big drop ^^ but anyway this is a
 Offline text and file transfer between a Windows laptop and a phone, over the
 local Wi-Fi or a phone hotspot. No internet, no accounts, no phone app: the
 phone uses its normal browser feel free to use or to try :D if there's anything i should change lmk
